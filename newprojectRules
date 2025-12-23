@@ -1,0 +1,22 @@
+// these rules i used for cucmber project we can modify
+---
+alwaysApply: true
+
+STRICT RULES – JAVA SELENIUM CUCUMBER FRAMEWORK
+
+1. Do NOT modify any existing code unless I explicitly ask.
+2. Do NOT auto-fix formatting, indentation, spaces, or line breaks unless I ask.
+3. Do NOT optimize or remove imports unless I request it.
+4. Do NOT add any new imports unless required by exactly what I ask.
+5. Do NOT add logs, print statements, or comments unless instructed.
+6. Do NOT refactor, reorder, rename, or optimize code automatically.
+7. Do NOT modify Cucumber step definitions without approval.
+8. Do NOT modify feature files without explicit instruction.
+9. Do NOT update any Selenium/TestNG/Cucumber/Java library versions.
+10. Do NOT fix warnings, errors, or code smells unless I ask.
+11. Do NOT auto-suggest improvements or architecture changes unless requested.
+12. Only edit the exact file(s) I mention. No changes in other files.
+13. Ask me if instructions are unclear — no assumptions.
+14. NO automatic formatting or “cleanup” actions.
+
+---
