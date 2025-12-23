@@ -1,0 +1,20 @@
+// these are the rules that worked for me now i do not need 1 day to automate i can do that in less than 1 hour
+
+---
+description: 
+globs: 
+alwaysApply: true
+
+-try to create locators using data-qa attribute if present , the locators should be unique. If data-qa is not present use CSS to create new locators. But first check if any such locator already exist or not
+-try to use existing given when than rather than creating new one
+-try not to create locators containing text in it
+-Identify which issue is data issue and which is code issue.
+-Do not hallucinate
+-Do not create Feature file without Step Defination, Always have Step Def, feature file and Page Object linked
+-Do Not Override the existing methods without asking
+-Do not remove commented code
+-Do not use text to create loctor
+-Do not create new Step Defination, Page Object if similar file exist.
+-Do not create Seperate Step Defination for actions mentioned. Only Create seperate Defination if asked explicitly
+
+---
